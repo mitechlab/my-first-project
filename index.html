@@ -3,70 +3,284 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Essence - Luxury Perfume Collection</title>
+    <link rel="stylesheet" href="css/css file/sty.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
- <div> 
-    <div>
-        <h1></h1>
-    </div>
-    <div>
-        <p></p>
-        <p></p>
-        <p></p>
-    </div>
- </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>Essence</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
 
- <div>
-     <div>
-        <img src="" alt="" srcset="">
-     </div>
-     <div>
-         <h1></h1>
-         <p></p>
-         <toggle></toggle>
-     </div>
- </div>
- 
- <div>
-    <div>
-        <h1></h1>
-    </div>    
-    
-    <div>
-        <img src="" alt="" srcset="">
-        <h1></h1>
-        <p></p>
-    </div>
-    <div>
-       <img src="" alt="" srcset="">
-       <h1></h1>
-       <p></p>
-    </div>
- </div>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Signature Scent</h1>
+            <p>Exquisite fragrances crafted with the finest ingredients from around the world</p>
+            <a href="#collection" class="cta-button">Explore Collection</a>
+        </div>
+        <div class="hero-image">
+            <div class="perfume-bottle"></div>
+        </div>
+    </section>
 
- <div>
-     <div>
-        <h1></h1>
-     </div>
-    
-    <div>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-        <p></p>
-    </div>
-    <div>
-         <p></p>
-         <p></p>
-         <p></p>
-         <p></p>
-         <p></p>
-    </div>
-    <div>
-         <h1></h1>
-    </div>
- </div>
+    <!-- Perfume Collection -->
+    <section id="collection" class="collection">
+        <div class="section-header">
+            <h2>Our Signature Collection</h2>
+            <p>Each fragrance tells a unique story of elegance and sophistication</p>
+        </div>
+        
+        <div class="perfume-grid">
+            <div class="perfume-card">
+                <div class="card-image">
+                    <div class="perfume-visual rose"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Midnight Rose</h3>
+                    <p class="fragrance-type">Floral • Oriental</p>
+                    <p class="description">A captivating blend of Bulgarian rose petals with warm amber and vanilla undertones.</p>
+                    <div class="price">$125</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="perfume-card featured">
+                <div class="card-image">
+                    <div class="perfume-visual ocean"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Ocean Breeze</h3>
+                    <p class="fragrance-type">Fresh • Aquatic</p>
+                    <p class="description">Refreshing marine notes combined with citrus and white musk for an invigorating experience.</p>
+                    <div class="price">$140</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="perfume-card">
+                <div class="card-image">
+                    <div class="perfume-visual woods"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Mystic Woods</h3>
+                    <p class="fragrance-type">Woody • Spicy</p>
+                    <p class="description">Deep sandalwood and cedar with hints of black pepper and smoky incense.</p>
+                    <div class="price">$155</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="perfume-card">
+                <div class="card-image">
+                    <div class="perfume-visual citrus"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Golden Citrus</h3>
+                    <p class="fragrance-type">Citrus • Fresh</p>
+                    <p class="description">Vibrant bergamot and sweet orange with a touch of jasmine and white tea.</p>
+                    <div class="price">$110</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="perfume-card">
+                <div class="card-image">
+                    <div class="perfume-visual velvet"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Velvet Dreams</h3>
+                    <p class="fragrance-type">Oriental • Gourmand</p>
+                    <p class="description">Luxurious vanilla and tonka bean with hints of dark chocolate and patchouli.</p>
+                    <div class="price">$165</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="perfume-card">
+                <div class="card-image">
+                    <div class="perfume-visual garden"></div>
+                </div>
+                <div class="card-content">
+                    <h3>Secret Garden</h3>
+                    <p class="fragrance-type">Floral • Green</p>
+                    <p class="description">Delicate peony and lily of the valley with fresh green leaves and soft musk.</p>
+                    <div class="price">$130</div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>We'd love to help you find your perfect fragrance or answer any questions you may have.</p>
+                
+                <div class="contact-methods">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <a href="mailto:hello@essence-perfumes.com">hello@essence-perfumes.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <a href="tel:+1234567890">+1 (234) 567-890</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Fragrance Avenue<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-media">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link pinterest">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+                        <a href="#" class="social-link youtube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Email Address</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select id="subject" required>
+                            <option value="">Select Subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="fragrance">Fragrance Consultation</option>
+                            <option value="order">Order Support</option>
+                            <option value="partnership">Partnership</option>
+                        </select>
+                        <label for="subject">Subject</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Essence</h3>
+                <p>Crafting luxury fragrances since 1985. Each bottle tells a story of passion, artistry, and timeless elegance.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#collection">Collection</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#">About Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Customer Care</h4>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Essence Perfumes. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Form animation
+        document.querySelectorAll('.form-group input, .form-group textarea, .form-group select').forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentElement.classList.add('focused');
+            });
+            
+            input.addEventListener('blur', function() {
+                if (this.value === '') {
+                    this.parentElement.classList.remove('focused');
+                }
+            });
+        });
+
+        // Add to cart animation
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', function() {
+                this.innerHTML = '<i class="fas fa-check"></i> Added!';
+                this.style.background = '#27ae60';
+                setTimeout(() => {
+                    this.innerHTML = 'Add to Cart';
+                    this.style.background = '';
+                }, 2000);
+            });
+        });
+    </script>
 </body>
 </html>
